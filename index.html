@@ -26,15 +26,15 @@
             </div>
           </div>
           <div class="bottom_header_content">
-            <button><i class="fa fa-users"></i></button>
-            <button class="active">Chats</button>
-            <button>Status</button>
-            <button>Calls</button>
+            <button id="user"><i class="fa fa-users"></i></button>
+            <button id="chats" class="active">Chats</button>
+            <button id="status">Status</button>
+            <button id="calls">Calls</button>
           </div>
         </div>
         <div class="screen">
           <div class="contact_list">
-            <ul>
+            <ul class="user_contact_list">
               <li>
                 <div class="profile_section">
                   <img src="icons/1.jpg" alt="" />
@@ -182,6 +182,10 @@
                 </div>
               </li>
             </ul>
+
+            <button class="chatbtns">
+              <i class="fa fa-commenting" aria-hidden="true"></i>
+            </button>
           </div>
 
           <!--  status area is stating here -->
@@ -234,9 +238,9 @@
                   <p>Yesterday</p>
                 </div>
               </li>
-               <p class="statusTxt">Viewed Updates</p>
-                             <li>
-                <div class="my_status ">
+              <p class="statusTxt">Viewed Updates</p>
+              <li>
+                <div class="my_status">
                   <img src="status/status/5.jpeg" alt="" />
                 </div>
                 <div class="status_contact">
@@ -245,7 +249,7 @@
                 </div>
               </li>
               <li>
-                <div class="my_status ">
+                <div class="my_status">
                   <img src="status/status/6.jpeg" alt="" />
                 </div>
                 <div class="status_contact">
@@ -254,7 +258,7 @@
                 </div>
               </li>
               <li>
-                <div class="my_status ">
+                <div class="my_status">
                   <img src="status/status/2.jpg" alt="" />
                 </div>
                 <div class="status_contact">
@@ -263,8 +267,243 @@
                 </div>
               </li>
             </ul>
+
+            <div class="status_btns">
+              <div class="block_btns">
+                <button><i class="fa fa-pencil"></i></button>
+                <button><i class="fa fa-camera"></i></button>
+              </div>
+            </div>
           </div>
           <!-- status area is ending here -->
+
+          <!-- calls area is starting here -->
+          <div class="calls_area">
+            <ul>
+              <li>
+                <div class="icon_call">
+                  <i class="fa fa-link" aria-hidden="true"></i>
+                </div>
+                <div class="call_link">
+                  <h5>Create call link</h5>
+                  <small>Shere a link for your Whatsapp call</small>
+                </div>
+              </li>
+              <p class="statusTxt">Recent</p>
+              <li>
+                <div class="call_img">
+                  <img src="icons/11.png" alt="" />
+                </div>
+                <div class="call_ling">
+                  <h5>Ayesha</h5>
+                  <small
+                    ><i
+                      class="fa fa-long-arrow-left missed"
+                      aria-hidden="true"
+                    ></i
+                    >Just now</small
+                  >
+                </div>
+                <i class="fa fa-phone calling_icon" aria-hidden="true"></i>
+              </li>
+              <li>
+                <div class="call_img">
+                  <img src="icons/11.png" alt="" />
+                </div>
+                <div class="call_ling">
+                  <h5>Ayesha</h5>
+                  <small
+                    ><i
+                      class="fa fa-long-arrow-left missed"
+                      aria-hidden="true"
+                    ></i
+                    >5 minutes ago</small
+                  >
+                </div>
+                <i class="fa fa-phone calling_icon" aria-hidden="true"></i>
+              </li>
+              <li>
+                <div class="call_img">
+                  <img src="icons/11.png" alt="" />
+                </div>
+                <div class="call_ling">
+                  <h5>Ayesha</h5>
+                  <small
+                    ><i
+                      class="fa fa-long-arrow-left missed"
+                      aria-hidden="true"
+                    ></i
+                    >8 minuts ago</small
+                  >
+                </div>
+                <i class="fa fa-phone calling_icon" aria-hidden="true"></i>
+              </li>
+              <li>
+                <div class="call_img">
+                  <img src="icons/11.png" alt="" />
+                </div>
+                <div class="call_ling">
+                  <h5>Ayesha</h5>
+                  <small
+                    ><i
+                      class="fa fa-long-arrow-left missed"
+                      aria-hidden="true"
+                    ></i
+                    >15 minuts ago</small
+                  >
+                </div>
+                <i
+                  class="fa fa-video-camera calling_icon"
+                  aria-hidden="true"
+                ></i>
+              </li>
+              <li>
+                <div class="call_img">
+                  <img src="icons/11.png" alt="" />
+                </div>
+                <div class="call_ling">
+                  <h5>Ayesha</h5>
+                  <small
+                    ><i
+                      class="fa fa-long-arrow-left missed"
+                      aria-hidden="true"
+                    ></i
+                    >18 minuts ago</small
+                  >
+                </div>
+                <i class="fa fa-phone calling_icon" aria-hidden="true"></i>
+              </li>
+              <li>
+                <div class="call_img">
+                  <img src="icons/11.png" alt="" />
+                </div>
+                <div class="call_ling">
+                  <h5>Ayesha</h5>
+                  <small
+                    ><i
+                      class="fa fa-long-arrow-left missed"
+                      aria-hidden="true"
+                    ></i
+                    >30 minuts ago</small
+                  >
+                </div>
+                <i class="fa fa-phone calling_icon" aria-hidden="true"></i>
+              </li>
+              <li>
+                <div class="call_img">
+                  <img src="icons/img3.png" alt="" />
+                </div>
+                <div class="call_ling">
+                  <h5>Brother</h5>
+                  <small
+                    ><i class="fa fa-long-arrow-left" aria-hidden="true"></i
+                    >yesterday</small
+                  >
+                </div>
+                <i class="fa fa-phone calling_icon" aria-hidden="true"></i>
+              </li>
+              <li>
+                <div class="call_img">
+                  <img src="icons/img5.png" alt="" />
+                </div>
+                <div class="call_ling">
+                  <h5>Amus Memon</h5>
+                  <small
+                    ><i class="fa fa-long-arrow-left" aria-hidden="true"></i
+                    >yesterday</small
+                  >
+                </div>
+                <i class="fa fa-phone calling_icon" aria-hidden="true"></i>
+              </li>
+              <li>
+                <div class="call_img">
+                  <img src="icons/11.png" alt="" />
+                </div>
+                <div class="call_ling">
+                  <h5>Mom</h5>
+                  <small
+                    ><i class="fa fa-long-arrow-left" aria-hidden="true"></i
+                    >yesterday</small
+                  >
+                </div>
+                <i class="fa fa-phone calling_icon" aria-hidden="true"></i>
+              </li>
+            </ul>
+            <button class="call_btns"><i class="fa fa-phone"></i></button>
+          </div>
+          <!-- calls area is ending here -->
+          <!-- community -->
+          <div class="community_area">
+            <ul>
+              <li>
+                <div class="community_icon">
+                  <i class="fa fa-users" aria-hidden="true"></i>
+                  <i class="fa fa-plus" aria-hidden="true"></i>
+                </div>
+                <div class="text_community">
+                  <h5>New community</h5>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <!-- community ended -->
+        </div>
+        <div class="contact_chat_area">
+          <div class="header_contact">
+            <div class="profile_contact">
+              <i class="fa fa-arrow-left back_btn"></i>
+              <img src="icons/img3.png" alt="" />
+            </div>
+            <div class="contact_name">
+              <h5>Mom</h5>
+              <small>online</small>
+            </div>
+            <i class="fa fa-ellipsis-v" aria-hidden="true"></i>
+          </div>
+          <div class="chat_screen">
+            <div class="chat">
+              <p class="left_chat">Assalam o Alaikum 👀</p>
+<p class="right_chat">Walaikum Salam 😎 kya scene hai?</p>
+
+<p class="left_chat">Scene full on hai, tum sunao 🤌</p>
+<p class="right_chat">Bas zindagi updates install kar rahi hai… error aa raha hai 😂</p>
+
+<p class="left_chat">🤣🤣 same yaar, meri to loading hi khatam nahi hoti</p>
+<p class="right_chat">Tumhara WiFi weak hai ya motivation? 😏</p>
+
+<p class="left_chat">Motivation free trial pe thi, expire ho gayi 😭</p>
+<p class="right_chat">Renew karwao phir, warna boss ban jao khud ke 😎</p>
+
+<p class="left_chat">Boss banne se pehle alarm se jeetna padega 😴</p>
+<p class="right_chat">Alarm to daily jeet jata hai tum se 💀</p>
+
+<p class="left_chat">Acha suno, chai ya coffee? ☕</p>
+<p class="right_chat">Chai ☕ — coffee feelings ko fake karti hai</p>
+
+<p class="left_chat">Bro spoke facts 💯</p>
+<p class="right_chat">Obviously, degree Google se li hai 😌</p>
+
+<p class="left_chat">😂😂 legend ho tum</p>
+<p class="right_chat">Thanks, certificate WhatsApp pe bhej doon? 📜</p>
+
+<p class="left_chat">Seen pe chhor dunga 😏</p>
+<p class="right_chat">Typical WhatsApp behavior detected ✔️</p>
+
+<p class="left_chat">Chalo baad me baat karte hain</p>
+<p class="right_chat">Haan jao, overthinking miss kar rahi hai tumhein 😂</p>
+
+            </div>
+          </div>
+          <div class="input">
+            <i class="fa fa-smile-o" aria-hidden="true"></i>
+            <input type="text" placeholder="Message">
+            <div class="more_icons">
+              <i class="fa fa-paperclip" aria-hidden="true"></i>
+              <i class="fa fa-usd" aria-hidden="true"></i>
+              <i class="fa fa-camera" aria-hidden="true"></i>
+            </div>
+            <button class="mic"><i class="fa fa-microphone"></i></button>
+          </div>
         </div>
       </div>
     </div>
